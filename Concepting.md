@@ -1,0 +1,17 @@
+In opdracht van het lectoraat van Urban Analytics maken wij: Stella, Oemar en Robert een datavisualisatie over een specifieke dataset aangeleverd door het lectoraat.
+
+# De Opdracht
+Maak een datavisualisatie die de afvalstromingen binnen de gemeente Amsterdam in kaart brengt. Een visualisatie die tot nieuw inzichten leidt
+
+## Ideeën generatie
+Om tot een product te komen moeten we met een concept komen. Het concept heeft in ieder geval 1 uitgangspunt: het moet een visualisatie zijn waarin er nieuwe inzichten aan bod komen.
+
+* Dashboard
+* Data plotten over kaart Amsterdam
+* Data groeperen op postcode
+* Data groeperen op afvalsoort
+* Data groeperen op bedrijfstype
+* Data groeperen op weken
+* Interactieve kaart met extra verdieping in Data door middel van meerdere diagrammen
+* Interactieve kaart met animatie die tijden en hoeveelheden laat zien a.d.h.v. bewegende lijnen
+* Interactieve kaart met tooltips
