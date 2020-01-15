@@ -1,5 +1,8 @@
 In opdracht van het lectoraat van Urban Analytics maken wij: Stella, Oemar en Robert een datavisualisatie over een specifieke dataset aangeleverd door het lectoraat.
 
+# Figma
+Bekijk het ontwerp op [Figma](https://www.figma.com/file/NokIdAQWWEF4ZJ2yWx8BSw/Zerowaste?node-id=0%3A1)
+
 # De Opdracht
 Maak een datavisualisatie die de afvalstromingen binnen de gemeente Amsterdam in kaart brengt. Een visualisatie die tot nieuw inzichten leidt
 
