@@ -42,17 +42,171 @@ Wat voor soort bedrijven per stadsdeel?
 [![Image from Gyazo](https://i.gyazo.com/256260dcb81c15bdaf09f69cd59d9e62.jpg)](https://gyazo.com/256260dcb81c15bdaf09f69cd59d9e62)
 [![Image from Gyazo](https://i.gyazo.com/74d57e5623f7cc47314d844bc704cc72.jpg)](https://gyazo.com/74d57e5623f7cc47314d844bc704cc72)
 
+### Ideeën voor het fysieke product 
+
+* 3d model met lampjes 
+* Projectie (met verschillende lagen/filters) 
+* Onderzetter in de vorm van Amsterdam die je koffie/thee warm houdt
+* Onderzetter in de vorm van Amsterdam die van kleur verandert door warmte
+* Onderzetter in de vorm van een vuilniszak
+* Amsterdam in de vorm van mini vuilniszakken 
+* USB met GPS -> verandert van kleur als je klikt op de plek waar je bent. 
+
+
 ### Feedback
 
 ## Week 2
+
+## Testplan
+
+Testplan Zero Waste  
+
+Test 1: Doel van de test: Te weten komen of en welke onduidelijkheden er zijn.
+
+Info
+Datum:
+Tijdstip: 
+Waar: 
+Naam testpersoon:
+Leeftijd testpersoon
+Baan: 
+
+Scenario: 
+Je werkt mee aan het project Zero Waste in Amsterdam, je zit achter je computer en je wilt graag meer te weten komen over het bedrijfsafval in Amsterdam. 
+
+Opdrachten tijdens de test: 
+
+1. Je wilt weten op welke dag het meeste afval wordt gegenereerd in Amsterdam. Waar kijk je naar? 
+
+
+
+
+
+
+
+2.  Op welke plekken wordt in Amsterdam het meeste afval gegenereerd op dinsdag? 
+
+Ze klok
+
+
+
+
+
+
+3. Filter op de gebieden die de meeste afval genereren. 
+
+
+
+
+
+4. Je wilt meer weten over dit gebied. Wat doe je? 
+
+Duidelijk
+
+
+5. Welk soort bedrijf komt in dit gebied het meeste voor? 
+
+
+
+
+
+
+
+Vragen na de test : 
+
+
+1.  Wat was je eerste indruk van deze visualisatie? 
+
+Kleuren 
+Oppervlakte 
+
+
+
+
+
+
+2. Wat was er duidelijk? 
+Kaart +grafiek 
+Interessant: info over de bedrijven 
+
+
+
+
+
+3. Wat was er onduidelijk? 
+Top tien is onduidelijk 
+Filter 
+
+
+4. Heb je nog vragen? 
+Wat zijn evenementen en markten? 
+Markten (dagen liggen vast) dit is interessanter! 
+Evenementen hebben alleen voor een bepaald moment 
+
+5. Wat zou je anders willen zien? 
+
+
+
+
+
+
+
+
+### Fake Data
+De aangeleverde data was alleen maar beschikbaar voor een kleine gebied in Oud-zuid. Wat de opdracht een stuk minder interessant maakte. Daarom hebben wij er voor gekozen om een fictieve dataset te genereren gebaseerd op variabelen die wel bestaan. SBI, KVK, Postcode nummers zijn bijvoorbeeld random gegenereerd maar passen wel in het plaatje van Amsterdam. Wij hebben voor deze constructie gekozen omdat de aangeleverde data 
+
 ### Coding
+Tijdens week 1 zijn we bezig geweest met het coderen van het prototype. Zodat we zo snel mogelijk over kunnen gaan op het testen van het product.
+
+Data is juist ingeladen en D3 werkt naar behoren. Nu verder bouwen! 
 ### Figma
+
+Bekijk het UX design op Figma
+[Figma](https://www.figma.com/file/NokIdAQWWEF4ZJ2yWx8BSw/Zerowaste?node-id=0%3A1)
+
 ### Visuals
+[![Image from Gyazo](https://i.gyazo.com/a94490ecac77b2df3ced8e30ee87a9fd.jpg)](https://gyazo.com/a94490ecac77b2df3ced8e30ee87a9fd)
+[![Image from Gyazo](https://i.gyazo.com/a2e893bdd97d23bca56d2a261494f1fe.jpg)](https://gyazo.com/a2e893bdd97d23bca56d2a261494f1fe)
+
 ### Feedback
 
 ## Week 3
+
+### Proces
+Maandag: 
+
+Vis: 
+- Nadenken over fysiek product (zie uitgeprinte tekening) 
+- Langs makerslab om te vragen over afspraak 
+
+Tech: 
+
+Dinsdag: 
+
+Vis: 
+Makerslab advies 
+
+
+Tech: 
+
+Woensdag
+
+Vis: Ontwerp gemaakt in Tinkercad, laten zien. -Feedback: muren moeten dikker 
+(helaas is dit bestand verloren gegaan). 
+Vakken overtrekken in Sketch (scherpe randen weghalen)
+
+Tech: 
+
+Donderdag:
+
+Vis: Probleem: het is heel lastig om de muren dik te krijgen. 
+
+
 ### Fysieke product
 
 ### Feedback
+Corine vindt het goed dat we eigen data hebben gegenereerd. 
+Het vergelijken van het aantal afvalzakken per postcodegebied moet wel in verhouding kloppen. We hebben er nog niet aan gedacht dat je een groot gebied niet echt kunt vergelijken met een kleiner gebied. Hier moeten we dus iets mee gaan doen. 
+
 
 ## Week 4
