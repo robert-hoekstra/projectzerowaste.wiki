@@ -18,3 +18,37 @@ Vestigingsnummer, kvk nummer, rechtsvorm, zaaknaam, kvk startdatum, straatnaam, 
 Data wordt door middel van de D3.js library geimporteerd met de `d3.csv` en `d3.dsv(";", dataset)` functies.
 
 De data wordt op die manier geparsed naar een array vol met objecten met key-value pairs. Over deze data kunnen wij itereren, aanpassen, 
+
+## Data uitrekenen
+```
+  dataset.forEach(element => {
+    parseInt(element.ma);
+    parseInt(element.di);
+    parseInt(element.woe);
+    parseInt(element.do);
+    parseInt(element.vr);
+    parseInt(element.zat);
+    parseInt(element.zo);
+
+    const weekTotaal =
+      parseInt(element.ma) +
+      parseInt(element.di) +
+      parseInt(element.woe) +
+      parseInt(element.do) +
+      parseInt(element.vr) +
+      parseInt(element.zat) +
+      parseInt(element.zo);
+
+
+    if (Number.isNaN(weekTotaal)) {
+      weekTotaal === 0;
+      return weekTotaal;
+    }
+```
+
+De cijfers per dag worden voor elk element omgezet in een cijfer type.
+Vervolgens worden de cijfers bij elkaar opgeteld in de variabele `weekTotaal`. Deze variabele laat per bedrijf zien wat de totalen zijn. Handig om te kijken welk bedrijf de grootste boosdoener is!
+
+
+
+
