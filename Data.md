@@ -82,6 +82,172 @@ De data wordt op die manier geparsed naar een array vol met objecten met key-val
 De cijfers per dag worden voor elk element omgezet in een cijfer type.
 Vervolgens worden de cijfers bij elkaar opgeteld in de variabele `weekTotaal`. Deze variabele laat per bedrijf zien wat de totalen zijn. Handig om te kijken welk bedrijf de grootste boosdoener is!
 
+## SBI code definieren
+
+```javascript
+sbiCollection.forEach(element2 => {
+      if (element.SBI === element2.Code) {
+        element.BEDRIJFSTYPE = element2.Betekenis;
+      }
+```
+
+## Totalen per postcodegebied per dag
+```javascript
+  let totalMonday = d3
+    .nest()
+    .key(function(d) {
+      return d.POSTCODE_NR;
+    })
+    .rollup(function(v) {
+      return d3.sum(v, function(d) {
+        return d.ma;
+      });
+    })
+    .entries(dataset);
+
+  let totalTuesday = d3
+    .nest()
+    .key(function(d) {
+      return d.POSTCODE_NR;
+    })
+    .rollup(function(v) {
+      return d3.sum(v, function(d) {
+        return d.di;
+      });
+    })
+    .entries(dataset);
+
+  let totalWednesday = d3
+    .nest()
+    .key(function(d) {
+      return d.POSTCODE_NR;
+    })
+    .rollup(function(v) {
+      return d3.sum(v, function(d) {
+        return d.wo;
+      });
+    })
+    .entries(dataset);
+
+  let totalThursday = d3
+    .nest()
+    .key(function(d) {
+      return d.POSTCODE_NR;
+    })
+    .rollup(function(v) {
+      return d3.sum(v, function(d) {
+        return d.do;
+      });
+    })
+    .entries(dataset);
+
+  let totalFriday = d3
+    .nest()
+    .key(function(d) {
+      return d.POSTCODE_NR;
+    })
+    .rollup(function(v) {
+      return d3.sum(v, function(d) {
+        return d.vr;
+      });
+    })
+    .entries(dataset);
+
+  let totalSaturday = d3
+    .nest()
+    .key(function(d) {
+      return d.POSTCODE_NR;
+    })
+    .rollup(function(v) {
+      return d3.sum(v, function(d) {
+        return d.za;
+      });
+    })
+    .entries(dataset);
+
+  let totalSunday = d3
+    .nest()
+    .key(function(d) {
+      return d.POSTCODE_NR;
+    })
+    .rollup(function(v) {
+      return d3.sum(v, function(d) {
+        return d.zo;
+      });
+    })
+    .entries(dataset);
+```
+
+## Totaal van aantal bedrijven in geselecteerd postcodegebied
+```javascript
+        const companyPostalListTotal = d3
+          .nest()
+          .key(function(data1) {
+            return data1.POSTCODE_NR;
+          })
+          .rollup(function(v) {
+            return v.length;
+          })
+          .entries(data1);
+
+---------
+        companyPostalListTotal.forEach(element => {
+          if (selectedPostalcode == element.key) {
+            selection = element.value;
+            return selection;
+          }
+        });
+```
+
+## Totaal van al het afval in geselecteerd postcodegebied
+```javascript
+        const postalAreaTotal = d3
+          .nest()
+          .key(function(data1) {
+            return data1.POSTCODE_NR;
+          })
+          .rollup(function(v) {
+            return {
+              Total: d3.sum(v, function(d) {
+                return parseFloat(d.weekTotaal);
+              })
+            };
+          })
+          .entries(data1);
+
+------
+        data1.forEach(element => {
+          if (selectedPostalcode == element.POSTCODE_NR) {
+            if (weeklyChampionTotal < element.weekTotaal) {
+              weeklyChampionTotal = element.weekTotaal;
+              weeklyChampion = element.ZAAKNAAM;
+            }
+          }
+          return;
+        });
+```
+
+## Oppervlakte van m2 naar km2 omrekenen
+```javascript
+        d3.select("#surface").text(
+          (selectedSurface / 1000000).toFixed(3) + " km2"
+        );
+```
+
+## Ratio uitrekenen per gebied
+Hoe dichter de ratio bij de 0 des te minder afwijkend het totaal is
+
+```javascript
+        d3.select("#postalAreaRatio").text(
+          "De ratio van dit gebied is: " +
+            ((selectedSurface / (postalAreaTotalSelection.Total / selection))/1000000).toFixed(
+              3
+            )
+        );
+```
+
+
+
 
 
 
