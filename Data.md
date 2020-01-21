@@ -27,6 +27,7 @@ Voor de dataset **dataset** hebben wij er voor gekozen om een fictieve dataset t
 * Huisnr <- Willekeurig getal
 * Straatnaam_tot <- Conjunctie van strnaam, whitespace & suffix
 * Postcode_nr <- reeks van 4 getallen die voorkomen in de lijst van 79 postcodegebieden in Amsterdam
+[Lijst van postcodegebieden](https://postcodebijadres.nl/amsterdam)
 
 * Postcode_le <- reeks van 2 letters/
 * Postcode <- conjunctie tussen postcode_nr & postcode_le
