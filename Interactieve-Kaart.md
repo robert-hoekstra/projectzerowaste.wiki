@@ -17,7 +17,7 @@ D3 is een JavaScript library waarmee rauwe data omgezet kan worden in datavisual
 
 De visual wordt afgevuurd met de functie `renderChart(parameter)`
 Daaraan kunnen er 3 parameters worden meegegeven die worden meegenomen in de 
-```
+```javascript
 function renderChart(data1, data2, data3) {
 var width = 760;
 var height = 600;
