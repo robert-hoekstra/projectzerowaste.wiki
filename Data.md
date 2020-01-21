@@ -1,7 +1,7 @@
 Dit gedeelte van de wiki beschrijft de data en wat er mee gedaan wordt.
 
 # Datasets
-```
+```javascript
   const dataset = await d3.dsv(";", "dataset/extraBedrijven.csv");
   const sbiCollection = await d3.dsv(";", "dataset/sbi_codes.csv");
   const eventCollection = await d3.dsv(";", "dataset/events_amsterdam.csv");
@@ -52,7 +52,7 @@ Data wordt door middel van de D3.js library geimporteerd met de `d3.csv` en `d3.
 De data wordt op die manier geparsed naar een array vol met objecten met key-value pairs. Over deze data kunnen wij itereren, aanpassen, 
 
 ## Data uitrekenen
-```
+```javascript
   dataset.forEach(element => {
     parseInt(element.ma);
     parseInt(element.di);
