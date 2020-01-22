@@ -14,6 +14,13 @@ Via knoppen kan de boordcomputer bediend worden en kan de gebruiker schakelen tu
 
 De data wordt elke week gedownload via de wifi adapter. Het fysieke product is dan altijd up to date samen met het digitale product!
 
+Het product bestaat grotendeels uit een houten behuizing die op maat wordt gemaakt door een snijmachine en een lasermachine. Om de gebieden te laten tekenen zijn we verder gegaan met het uitsnijden van de stadsdelen in plaats van de postcodegebieden. Omdat de postcodegebieden te nauw op elkaar zaten.
+
+[![Image from Gyazo](https://i.gyazo.com/099f61d333a6b0503da1bf94d5ad4761.png)](https://gyazo.com/099f61d333a6b0503da1bf94d5ad4761)
+
+En vervolgens snijden!
+[![Image from Gyazo](https://i.gyazo.com/5b56c7db5ccc75b118076c779900e5f0.jpg)](https://gyazo.com/5b56c7db5ccc75b118076c779900e5f0)
+
 ## Feedback
 * De gaten voor de Arduino knoppen waren wat aan de grote kant in vergelijking met de kaart. 
 * Er was weinig margin aan de zijkant van de kaart. 
