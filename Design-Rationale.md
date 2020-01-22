@@ -4,31 +4,35 @@ Wij hebben aan de hand van wat er verteld werd tijdens de eerste pitch, eisen va
 
 Vervolgens hebben wij vragen opgesteld (zie interessante vragen), waarvan we dachten dat ze interessant zijn voor de opdrachtgever. Die vragen willen we kunnen beantwoorden met onze visualisatie. 
 
-Daarna hebben we nagedacht over welke data antwoordt geeft op deze vragen en hoe we deze data wilden ordenen. Daaruit volgde het overzichtje.
+Daarna hebben we nagedacht over welke data antwoord geeft op deze vragen en hoe we deze data wilden ordenen. Daaruit volgde het overzichtje.
 Ook dachten wij na over de volgorde van de informatie die wordt laten zien kan worden. Daaruit kwam de flow naar voren. 
 
+## Visual
 Om een beeld te krijgen over hoe ons product er uit zou gaan zien, deden we inspiratie op door op Pinterest te kijken. We zochten naar dashboards met plattegronden, en pie charts. 
  
 Na dit gedaan te hebben konden we beginnen met het schetsen van wireframes. Dit deden wij met behulp van FIGMA, een prototype programma waarmee je samen aan één project kunt werken.
 
+## Tech
 De data die wij hebben ontvangen van het lectoraat is een spreadsheet met verschillende gegevens zoals: Vestigingsnummer, KVKnummer, Rechtsvorm, Zaaknaam, KVK-startdatum, Straat, Huisnummer, Postcode, SBI, aantallen per dag maandag tot en met zondag. Er zijn nog meer kolommen beschikbaar maar die hebben wij weggelaten gezien zowel het lectoraat als wij niet konden achterhalen wat de kolommen betekenen.
 
 De data hebben wij vervolgens geanalyseerd samen met andere groepen. Waar wij al gauw tegenaan liepen is dat de data niet voor Amsterdam breed is. Maar alleen voor een kleine regio in de pijp.
 
 We gaan vragen of er meer data beschikbaar is.
 
+## Feedback
 Ten slotte ontvingen wij in deze week de eerste feedback bij het gesprek met Frank en Laurens. Een verbeterpunt was om ook na te denken over het fysieke product. Dat hadden we namelijk nog niet gedaan. 
 
 
 # Week 2
 
-
+## Visual
 Om op ideeën te komen voor het fysieke product hebben wij eerst een Pinterestpagina gemaakt. Vervolgens maakten we een lijstje met ideeën. Tevens stelden wij een testplan op, zodat we deze nog dezelfde week zouden kunnen testen met Corine. Helaas kon zij pas na de vakantie weer afspreken. Een verbeterpunt dat Frank ons gaf bij het feedbackgesprek van deze week, was dat we ook moesten denken aan storytelling en niet alleen droge data moeten laten zien in ons product. 
 
 De data die aangeleverd was bleek inderdaad alleen over De Pijp te gaan. Meer is volgens de opdrachtgever ook niet nodig omdat het idee in principe hetzelfde blijft (als we spreken op basis van schaal).
 
 Gezien de datasets die aangeboden worden door de gemeente van Amsterdam lijkt het ons juist wel interessant om te kijken hoe we data inzichtelijk kunnen maken voor de hele stad.
 
+## Tech
 Wij hebben gekozen om een eigen dataset te genereren. Een dataset die voldoet aan het format van het aangeleverde bestand. Deze dataset omvat alle postcodegebieden van Amsterdam. In tegenstelling tot de originele dataset.
 
 Het maken van de dataset is gedaan door te kijken welke rechtsvormen er bestaan, welke postcodegebieden Amsterdam kent, welke SBI codes er bestaan, hoe een kvk en vestigingsnummer eruit ziet.
@@ -40,6 +44,7 @@ De dataset is te vinden op de GitHub repository onder Docs -> Datasets -> ExtraB
 
 # Week 3
 
+## Visual
 Deze week begonnen wij weer met de pitch bij de opdrachtgever en wij presenteerden wederom ons (ondertussen verder uitgewerkte) concept, waarna wij weer nieuwe feedback ontvingen. 
 Er waren twee dingen waar we nog naar moesten kijken: 
 
@@ -58,7 +63,7 @@ Uiteindelijk hebben we de kaart uit laten snijden door de laser printer. Dat res
 De gaten voor de arduino knoppen waren wat aan de grote kant in vergelijking met de kaart. 
 Er was weinig margin aan de zijkant van de kaart. 
 
-
+## Tech
 De dataset is goedgekeurd door het lectoraat en de argumentatie om een grotere dataset te maken is goedgekeurd.
 
 We zijn aan de slag gegaan om de kaart van Amsterdam te projecteren met D3. De postcodegebieden inclusief oppervlakte per m2 worden aangeleverd in GeoJson format.
@@ -67,6 +72,7 @@ Met D3 worden deze ingeladen en geprojecteerd. Om vervolgens te kunnen interacte
 
 # Week 4
 
+## Visual
 Deze week legden wij op maandag de focus weer even op het digitale product. In week 2 hadden wij namelijk een testplan en een prototype gemaakt, en die konden we nu gaan testen met Corine. De testresultaten komen erg overeen met de eerdere ontvangen feedback uit week 3. Toch was het handig om even te testen met opdrachtgever zelf om te zien wat haar indruk van het product was. Nieuwe inzichten die naar voren kwamen: 
 
 We gebruiken nu een kaart met postcodegebieden inclusief water. Op het water zitten natuurlijk geen bedrijven en als je twee gebieden met elkaar gaat vergelijken en daarbij het oppervlakte meeneemt, zou het water eigenlijk weggelaten moeten worden.
@@ -75,6 +81,7 @@ De schakelknop die de gebieden laat zien waar de meeste afval wordt gegenereerd,
 Na de test zijn we direct op zoek gegaan naar een kaart met postcodegebieden in Amsterdam exclusief water. Die vonden wij op de site van de gemeente bij de open maps data. Voor het fysieke product besloten wij toch ook deze kaart te gaan gebruiken en de kaart met de stadsdelen niet meer te gebruiken. Deze keuze is gebaseerd op het feit dat ons digitale product de postcodegebieden laat zien in Amsterdam en het zou raar zijn als het fysieke product daar niet bij aansluit doordat het stadsdelen laat zien. Het fysieke product is namelijk een toevoeging aan het digitale product. Door deze iteratieslag zijn we ook van het Arduino idee afgestapt. We hebben een nieuw ontwerp voor het fysieke product bedacht. 
 Bij het Makerslab zijn we weer langs gegaan voor tips en advies over het materiaal. Ook hebben we gevraagd hoe het maken van een doosje werkt. Daar is een aparte site voor. De kaart svg hebben we in het programma op het doosje geplakt. 
 
+## Tech
 De data wordt steeds informatiever door meer variabelen toe te kennen. We kregen de opmerking dat het handig zou zijn als je een bepaalde ratio in een postcodegebied kan uitlezen. Zodat je weet of het totaal aantal afval dat er in een postcodegebied wel een beetje in verhouding staat tot de andere gebieden. We kijken dan naar aantal zakken vuil, aantal bedrijven en oppervlakte van het postcodegebied.
 
 Naast de ratio valt er nu uit te lezen wie de grootste vervuiler is. Hoeveel afval de nummer één produceert. Het zou in principe ook mogelijk moeten zijn om meer informatie te winnen over wat voor soort afval er wordt geproduceerd.
