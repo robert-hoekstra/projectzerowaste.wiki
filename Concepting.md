@@ -3,7 +3,7 @@ In opdracht van het lectoraat van Urban Analytics maken wij: Stella, Oemar en Ro
 # Figma
 Bekijk het ontwerp op [Figma](https://www.figma.com/file/NokIdAQWWEF4ZJ2yWx8BSw/Zerowaste?node-id=0%3A1)
 
-[Image from Gyazo](https://i.gyazo.com/386ceab4a5643d4616e9a26c43029b33.gif)
+[![Image from Gyazo](https://i.gyazo.com/386ceab4a5643d4616e9a26c43029b33.gif)](https://gyazo.com/386ceab4a5643d4616e9a26c43029b33)
 
 # De Opdracht
 Maak een datavisualisatie die de afvalstromingen binnen de gemeente Amsterdam in kaart brengt. Een visualisatie die tot nieuw inzichten leidt
