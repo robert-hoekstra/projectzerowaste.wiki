@@ -1,3 +1,25 @@
+# In het kort
+
+## Digitale visualisatie: 
+
+* We hebben besloten om zelf een dataset te maken zodat we een breder beeld krijgen van het restafval in heel Amsterdam (zie de data pagina). 
+* We hebben gekozen voor de data van de postcodegebieden omdat deze al overeenkwam met de aangeleverde dataset. 
+* Het product voldoet aan de wensen van de opdrachtgever omdat: 
+* De opdrachtgever kan zien waar, wanneer en door welk bedrijf de meeste afval gegenereerd wordt in Amsterdam (zie de readme voor uitleg van het product) https://github.com/robert-hoekstra/projectzerowaste/wiki/Data. 
+* De opdrachtgever ook een andere dataset kan inladen.
+* Ontvangen feedback tijdens pitches met de opdrachtgever zijn verwerkt. Dit zijn: 
+* Het in acht nemen van het oppervlakte van een postcodegebied. 
+* Het uitsluiten van een kaart inclusief water 
+* Zorgen voor een helder design
+
+
+## Fysieke product: 
+
+Het digitale product ondersteunt het digitale eindproduct omdat: 
+* De kaart die we gebruiken, dezelfde kaart is als de kaart van het digitale product 
+* Het fysieke product in verbinding staat met de digitale dataset (in de ideale wereld).
+* De layout hetzelfde is als het digitale product
+
 # Week 1
 
 Wij hebben aan de hand van wat er verteld werd tijdens de eerste pitch, eisen van de opdrachtgever genoteerd. Met behulp van deze eisen zijn wij ideeën gaan genereren. 
@@ -87,3 +109,20 @@ De data wordt steeds informatiever door meer variabelen toe te kennen. We kregen
 Naast de ratio valt er nu uit te lezen wie de grootste vervuiler is. Hoeveel afval de nummer één produceert. Het zou in principe ook mogelijk moeten zijn om meer informatie te winnen over wat voor soort afval er wordt geproduceerd.
 
 Je kunt ook zien wat het totaal is voor een geselecteerd postcodegebied. En welke andere bedrijven er in dat gebied bij de top 10 horen.
+
+# Week 5
+
+Deze week zijn we bezig geweest met de afronding van het product. Voor het fysieke product zijn we nog een keer naar het Makerslab gegaan. De berekende data 
+Het fysieke product is in elkaar gezet en het digitale product is vormgegeven. Verder hebben we de opleveringen 
+Deze week stond in het teken van het omschakelen naar GitHub Wiki en het documenteren van het proces voor ieder individu. De applicatie staat live en de laatste tweaks worden nog toegevoegd betreft de opmaak en de leesbaarheid. Readme is aangevuld. 
+
+
+# Taakverdeling 
+
+## Tech
+Robert heeft als techer de taak op zich genomen om het digitale product te realiseren. 
+Verder heeft hij: Telkens voor een mooie powerpointpresentatie gezorgd bij de pitches, het proces van het tech-gedeelte omschreven in de design rationale, de productomschrijvingen geschreven, en de documentatie op github verzorgd.  
+
+## Visual
+Stella en Oemar hebben zich de eerste twee weken vooral beziggehouden met de visualisatie van het digitale product. Oemar begon met het maken van wireframes en Stella stelde eerst wat interessante vragen op, waar de visualisatie antwoord op zou moeten gaan geven. Vaak werd er samen overlegd (ook met Robert) en werkten Oemar en Stella gelijktijdig zelfstandig in Figma, waarin ze wireframes ontwierpen. Verder in de laatste drie weken lag de focus op het fysieke product. Om te kijken of de opdrachtgever tevreden was met de wireframes is er in week 3 gezamenlijk een test uitgevoerd met de opdrachtgever. Taken zoals advies vragen over de beste materialen, informatie vragen in het Makerslab etc. werden vaak door één persoon gedaan. Het bouwen van het product in het Makerslab werd samen gedaan. In de laatste week heeft Oemar uiteindelijk gezorgd voor de afwerking van het product (de onderdelen samenstellen tot het eindproduct) en Stella heeft zich beziggehouden met het schrijven van de Design Rationale. Oemar zocht voor het digitale product nog naar iconen die goed bij elkaar passen. Verder is er met zijn drieën in de laatste week weer nagedacht over de vormgeving van het digitale product.  
+
