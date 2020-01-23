@@ -52,4 +52,11 @@ Doordat de houten plaat bepaalde gebieden afdekt schijnt er licht door de gebied
 Binnenin de lightbox zal een sterke lichtbron geïnstalleerd worden. Het licht moet sterk genoeg zijn om elk gebied te kunnen vullen.
 
 # Week 5
+[![Image from Gyazo](https://i.gyazo.com/af0f9c78975db3196147ac8ec7cfac67.jpg)](https://gyazo.com/af0f9c78975db3196147ac8ec7cfac67)
+
+Het fysieke product is klaar voor gebruik.
+
+Momenteel werkt het product met losstaande lampen. Het idee is om een permanente lichtbron te installeren waardoor het product altijd direct klaar is voor gebruik.
+
+De houten diskettes die worden ingevoerd representeren de gebieden die het meeste afval produceren voor de geselecteerde dag.
 
