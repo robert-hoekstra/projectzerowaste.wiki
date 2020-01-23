@@ -5,6 +5,8 @@ Dit gedeelte van de wiki beschrijft de data en wat er mee gedaan wordt.
   const dataset = await d3.dsv(";", "dataset/extraBedrijven.csv");
   const sbiCollection = await d3.dsv(";", "dataset/sbi_codes.csv");
   const eventCollection = await d3.dsv(";", "dataset/events_amsterdam.csv");
+
+  const geojson2 = dataset/geojson2.json
 ```
 * **dataset** <- een zelfgegenereerde dataset met de volgende kolommen:
 Vestigingsnummer, kvk nummer, rechtsvorm, zaaknaam, kvk startdatum, straatnaam, whitespace, suffic, huisnummer, straatnaam_totaal, postcode nummer, postcode letter, Postcode, SBI, ma, di, wo, do, vr, za, zo 
